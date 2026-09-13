@@ -13,6 +13,7 @@ utilities that keep private data on the machine they run on.
 ### [UsageLoop for Codex](https://github.com/benthompsondev/usageloop)
 
 [Download for Windows](https://github.com/benthompsondev/usageloop/releases/latest/download/UsageLoop-Setup.exe)
+· [Linux download](https://benthompsondev.github.io/usageloop/#download)
 · [View project](https://benthompsondev.github.io/usageloop/)
 · [Report a problem](https://github.com/benthompsondev/usageloop/issues/new?template=bug_report.yml)
 
@@ -23,7 +24,8 @@ ends overnight leaves the next reset sitting idle until you come back.
 UsageLoop starts it on a schedule you set: one time, separate weekday and
 weekend times, or a different time for every day. It keeps windows rolling
 through the day and pauses overnight. Local-first: no API key, telemetry, or
-cloud account. It does not add quota or bypass limits. Windows and Linux.
+cloud account. Each start uses some subscription allowance; it does not add
+quota or bypass limits. Windows and Linux.
 
 ### [CloakScan](https://github.com/benthompsondev/cloakscan)
 
