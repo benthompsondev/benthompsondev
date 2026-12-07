@@ -17,15 +17,15 @@ utilities that keep private data on the machine they run on.
 · [View project](https://benthompsondev.github.io/usageloop/)
 · [Report a problem](https://github.com/benthompsondev/usageloop/issues/new?template=bug_report.yml)
 
-**Plan when your Codex day starts.**
+**Keep your Codex windows rolling.**
 
-Your 5-hour window only begins when you actually use Codex, so a window that
-ends overnight leaves the next reset sitting idle until you come back.
-UsageLoop starts it on a schedule you set: one time, separate weekday and
-weekend times, or a different time for every day. It keeps windows rolling
-through the day and pauses overnight. Local-first: no API key, telemetry, or
-cloud account. Each start uses some subscription allowance; it does not add
-quota or bypass limits. Windows and Linux.
+Schedule when your next five-hour window starts, then let your weekly routine
+keep windows rolling during the day and pause overnight. If your computer is
+awake and the safety checks pass, your next countdown can start while you're
+away. UsageLoop also shows remaining allowance and reset times from the tray
+or mini view, and can remind you before a banked reset expires.
+
+Free, open source and local-first for Windows and Linux.
 
 ### [CloakScan](https://github.com/benthompsondev/cloakscan)
 
