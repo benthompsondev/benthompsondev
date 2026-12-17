@@ -22,6 +22,13 @@ Free, open source and local-first for Windows and Linux. Check reset countdowns,
 
 - **[CloakScan](https://github.com/benthompsondev/cloakscan)** came out of getting my PowerShell scripts ready to share. It can replace private names and still leave you with code you can follow. [Try a sample in your browser](https://benthompsondev.github.io/cloakscan/) or [get the desktop app](https://github.com/benthompsondev/cloakscan/releases/latest).
 - **[SignalSpace Finance](https://github.com/benthompsondev/ledger-local-finance)** helps me figure out what changed since last month without uploading bank statements. [Tour the app with sample data](https://benthompsondev.github.io/ledger-local-finance/) or [download the Windows beta](https://github.com/benthompsondev/ledger-local-finance/releases/latest/download/SignalSpaceFinance-setup.exe).
-- **[Enterprise PowerShell Systems](https://github.com/benthompsondev/enterprise-powershell-systems)** covers onboarding, endpoint migrations and Microsoft 365 with fake data. Start with [the mailbox check](https://benthompsondev.github.io/shared-mailbox-migration-readiness/) if you want to see how I troubleshoot.
+
+## [Enterprise PowerShell Systems](https://github.com/benthompsondev/enterprise-powershell-systems)
+
+One learner appeared on three rows. Another had three permissions in a single cell. I built the onboarding workflow to figure out who already had an account and what each team still needed to do.
+
+[Follow a learner through the PowerShell demo](https://benthompsondev.github.io/powershell-user-onboarding/). Seven sample rows become four identity plans and nine responses. The people are fictional and the changes are simulated.
+
+[Browse all seven projects](https://github.com/benthompsondev/enterprise-powershell-systems/blob/main/docs/script-index.md) · [See the demo checks](https://github.com/benthompsondev/enterprise-powershell-systems/actions)
 
 [Explore the rest of my work](docs/portfolio-map.md) · [Report a UsageLoop issue](https://github.com/benthompsondev/usageloop/issues/new?template=bug_report.yml) · [Sponsor my projects](https://github.com/sponsors/benthompsondev)
