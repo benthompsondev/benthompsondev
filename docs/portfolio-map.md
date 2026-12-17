@@ -44,11 +44,19 @@ The Windows installer includes a React and TypeScript interface, a Rust/Tauri sh
 
 These demos use fake records and local files. They cover automation I wrote, migrations I supported and scripts I reviewed for other teams.
 
-- [Learner onboarding](https://github.com/benthompsondev/enterprise-powershell-systems/tree/main/enterprise-healthcare-systems/learner-onboarding-automation) takes an intake file through validation, account planning and handoff.
-- [Password remediation](https://github.com/benthompsondev/enterprise-powershell-systems/tree/main/enterprise-healthcare-systems/password-remediation-workflow) keeps state between runs and rechecks accounts before following up.
+### [PowerShell user onboarding](https://benthompsondev.github.io/powershell-user-onboarding/)
+
+An outside system sends one row per permission in some cases and a list in others. In the sample, seven rows describe four people. Two need new accounts, one has a disabled account and one has an enabled account. The workflow returns nine responses because each person needs a separate response for each distinct access type.
+
+[Choose a learner](https://benthompsondev.github.io/powershell-user-onboarding/#walkthrough) · [Read the script](https://github.com/benthompsondev/enterprise-powershell-systems/blob/main/enterprise-healthcare-systems/learner-onboarding-automation/scripts/Invoke-AccountOnboardingDemo.ps1) · [Compare the plan](https://github.com/benthompsondev/enterprise-powershell-systems/blob/main/enterprise-healthcare-systems/learner-onboarding-automation/examples/sample-output/external-access-plan.csv) with [the response file](https://github.com/benthompsondev/enterprise-powershell-systems/blob/main/enterprise-healthcare-systems/learner-onboarding-automation/examples/sample-output/upstream-response-export.csv) · [Run the demo check](https://github.com/benthompsondev/enterprise-powershell-systems/blob/main/enterprise-healthcare-systems/learner-onboarding-automation/tests/Run-DemoCheck.ps1)
+
+### More automation and review work
+
+- [Password remediation](https://github.com/benthompsondev/enterprise-powershell-systems/tree/main/enterprise-healthcare-systems/password-remediation-workflow) rechecks accounts before every reminder. The [final sample report](https://github.com/benthompsondev/enterprise-powershell-systems/blob/main/enterprise-healthcare-systems/password-remediation-workflow/examples/sample-output/remediation-summary.csv) separates compliant accounts, planned resets and skips.
 - [Workstation replacements](https://github.com/benthompsondev/enterprise-powershell-systems/tree/main/enterprise-endpoint-systems/workstation-migration-state-toolkit) and [browser migration](https://github.com/benthompsondev/enterprise-powershell-systems/tree/main/enterprise-endpoint-systems/browser-bookmark-migration) cover what to capture, restore and verify.
 - [Exchange migration support](https://github.com/benthompsondev/enterprise-powershell-systems/tree/main/enterprise-messaging-systems/o365-migration-readiness-toolkit) includes the checks behind my [shared mailbox case study](https://benthompsondev.github.io/shared-mailbox-migration-readiness/).
-- [Identity migration](https://github.com/benthompsondev/enterprise-powershell-systems/tree/main/enterprise-identity-systems/workforce-platform-identity-migration) and [code review examples](https://github.com/benthompsondev/enterprise-powershell-systems/tree/main/enterprise-support-systems/enterprise-support-and-code-review-utilities) cover messy source data and explaining a fix to the next person.
+- [Identity migration](https://github.com/benthompsondev/enterprise-powershell-systems/tree/main/enterprise-identity-systems/workforce-platform-identity-migration) separates account decisions from mailbox and licensing work.
+- [Support utilities and code review](https://github.com/benthompsondev/enterprise-powershell-systems/tree/main/enterprise-support-systems/enterprise-support-and-code-review-utilities) include a group audit I built and [examples of feedback I gave other teams](https://github.com/benthompsondev/enterprise-powershell-systems/blob/main/enterprise-support-systems/enterprise-support-and-code-review-utilities/docs/sanitized-review-examples.md).
 
 ## Wedding 50/50 Draw
 
